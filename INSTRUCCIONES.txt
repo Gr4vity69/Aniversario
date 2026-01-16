@@ -1,0 +1,12 @@
+COMO USAR ESTE JUEGO DESDE UN PENDRIVE O OFFLINE
+==================================================
+
+¡Hola! Este juego ya está configurado para ser totalmente portátil y funcionar sin conexión a internet.
+
+INSTRUCCIONES:
+1. Copia toda la carpeta del proyecto (o los archivos `index.html` y la carpeta `games`) a tu pendrive o cualquier ubicación de tu computadora.
+2. Abre el archivo `index.html` haciendo doble clic sobre él.
+3. ¡Disfruta del juego!
+
+NOTA TÉCNICA:
+Se ha modificado el código para que no requiera un servidor web para cargar la configuración. Ahora toda la información del juego está incrustada en el archivo `index.html`, por lo que funcionará perfectamente al abrirlo directamente desde el explorador de archivos (protocolo file://).

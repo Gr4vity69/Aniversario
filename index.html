@@ -369,6 +369,7 @@
     <div id="content"></div>
 </div>
 
+<script src="config.js"></script>
 <script>
     // Sistema de estado del juego
     const GameState = {
@@ -379,7 +380,9 @@
         LOADING: 'loading'
     };
     
-    let config;
+    // Configuración cargada desde config.js
+    const config = window.gameConfig || {};
+
     let currentQuestion = 0;
     let gameState = GameState.LOADING;
     let questions = [];
@@ -1109,15 +1112,8 @@
     // Cargar configuración
     async function loadConfig() {
         showLoading(true);
-        const url = window.location.pathname;
-        const gameId = url.split('/')[2];
         
         try {
-            // Cargar config.json desde la raíz del proyecto
-            const res = await fetch('./config.json');
-            if (!res.ok) throw new Error('Error cargando config.json');
-            config = await res.json();
-
             // Título
             document.getElementById('title').textContent = config.title || 'Búsqueda del Tesoro';
             document.title = config.title || 'Búsqueda del Tesoro';
